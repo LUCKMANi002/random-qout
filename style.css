@@ -1,0 +1,29 @@
+ header{
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-shadow: 5px 10px 5px black;
+ }
+.main-contener{
+    width: 80%;
+    box-shadow: 1px 1px 15px;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 10px auto;
+    text-align: center;
+    background-color: #413e5a;
+}
+#quots-changers{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 25px;
+    color: white;
+}
+
+button{
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    background-color: #00000098;
+    color: white;
+    margin-top: 20px;
+}
